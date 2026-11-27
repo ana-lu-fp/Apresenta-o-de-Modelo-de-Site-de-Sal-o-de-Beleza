@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ateliê Belle Époque — Salão de Beleza & Spa de Luxo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- HEADER INSTITUCIONAL -->
+    <header>
+        <div class="container nav-wrap">
+            <a href="#inicio" class="brand" onclick="navegarPara('inicio'); return false;">
+                <div class="brand-icon">
+                    <i data-lucide="sparkles" style="width:20px; height:20px;"></i>
+                </div>
+                <div class="brand-text">
+                    <strong>Belle Époque</strong>
+                    <span>Salão de Beleza & Spa • Altíssimo Padrão</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="desktopNav">
+                <a href="#inicio" data-target="inicio" class="active" onclick="navegarPara('inicio'); return false;">Início</a>
+                <a href="#sobre" data-target="sobre" onclick="navegarPara('sobre'); return false;">Sobre o Salão</a>
+                <a href="#servicos" data-target="servicos" onclick="navegarPara('servicos'); return false;">Procedimentos</a>
+                <a href="#equipe" data-target="equipe" onclick="navegarPara('equipe'); return false;">Nossa Equipe</a>
+                <a href="#galeria" data-target="galeria" onclick="navegarPara('galeria'); return false;">Consultório / Espaço</a>
+                <a href="#agendamento" data-target="agendamento" onclick="navegarPara('agendamento'); return false;">Agendamento</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#agendamento" class="btn-whatsapp-nav interactive-btn" onclick="navegarPara('agendamento'); return false;">
+                    <i data-lucide="calendar" style="width:17px; height:17px;"></i>
+                    <span>Agendar Horário</span>
+                </a>
+                <button class="mobile-menu-btn interactive-btn" onclick="toggleMobileMenu()" aria-label="Abrir menu">
+                    <svg width="24" height="20" viewBox="0 0 24 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="24" height="3.2" rx="1.6" fill="currentColor"/>
+                        <rect y="8.4" width="24" height="3.2" rx="1.6" fill="currentColor"/>
+                        <rect y="16.8" width="24" height="3.2" rx="1.6" fill="currentColor"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MENU MOBILE COM GAVETA E UNDERLINE ANIMADO -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+        <a href="#inicio" onclick="navegarPara('inicio'); toggleMobileMenu(); return false;">Início</a>
+        <a href="#sobre" onclick="navegarPara('sobre'); toggleMobileMenu(); return false;">Sobre o Salão</a>
+        <a href="#servicos" onclick="navegarPara('servicos'); toggleMobileMenu(); return false;">Procedimentos</a>
+        <a href="#equipe" onclick="navegarPara('equipe'); toggleMobileMenu(); return false;">Nossa Equipe</a>
+        <a href="#galeria" onclick="navegarPara('galeria'); toggleMobileMenu(); return false;">Consultório / Espaço</a>
+        <a href="#agendamento" onclick="navegarPara('agendamento'); toggleMobileMenu(); return false;">Agendamento</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid">
+            <div>
+                <div class="hero-badge">
+                    <i data-lucide="award" style="width:15px; height:15px;"></i>
+                    <span>Excelência em Cabelos, Estética & Noivas</span>
+                </div>
+                <h1>Redescubra sua beleza com sofisticação e <em>exclusividade</em>.</h1>
+                <p>No <strong>Ateliê Belle Époque</strong>, unimos visagismo avançado, tratamentos capilares de alta performance e um atendimento personalizado para revelar o seu melhor.</p>
+                <div class="hero-actions">
+                    <a href="#agendamento" class="btn-primary interactive-btn" onclick="navegarPara('agendamento'); return false;">
+                        <i data-lucide="message-circle" style="width:18px; height:18px;"></i>
+                        Agendar pelo WhatsApp
+                    </a>
+                    <a href="#servicos" class="btn-secondary interactive-btn" onclick="navegarPara('servicos'); return false;">
+                        Ver Procedimentos
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-portrait-box">
+                <div class="portrait-frame">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=85" alt="Salão de Beleza Ateliê Belle Époque">
+                </div>
+                <div class="floating-crp">
+                    <i data-lucide="star" style="width:22px; height:22px; fill:var(--gold-muted); color:var(--gold-muted);"></i>
+                    <div>
+                        <strong style="display:block; font-size:0.88rem; color:var(--sage-deep);">Prêmio Top Salão 2026</strong>
+                        <span style="font-size:0.78rem; color:var(--text-muted);">Excelência em Atendimento & Estética</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE O SALÃO -->
+    <section id="sobre" class="section about-section reveal">
+        <div class="container about-grid">
+            <div class="about-img-wrap">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=85" alt="Ambiente sofisticado do Salão Belle Époque">
+            </div>
+            <div>
+                <span class="section-tag">Nossa História</span>
+                <h2 class="section-title">Um refúgio de beleza, cuidado e bem-estar no coração da cidade</h2>
+                <p style="color:var(--text-muted); margin-bottom:14px; margin-top:14px;">Fundado com a missão de transformar o ritual de beleza em uma experiência memorável, o <strong>Ateliê Belle Époque</strong> conta com instalações modernas, arquitetura clássico-contemporânea e profissionais renomados internacionalmente.</p>
+                <p style="color:var(--text-muted); margin-bottom:20px;">Trabalhamos exclusivamente com marcas premium globais (L'Oréal Professionnel, Kérastase, Wella Professionals e Joico) para garantir a saúde e integridade absoluta dos seus fios e pele.</p>
+
+                <div class="company-badges">
+                    <span class="company-badge"><i data-lucide="check-circle" style="width:16px; height:16px;"></i> Produtos 100% Originais & Importados</span>
+                    <span class="company-badge"><i data-lucide="coffee" style="width:16px; height:16px;"></i> Espaço Café & Bar Exclusivo</span>
+                    <span class="company-badge"><i data-lucide="car" style="width:16px; height:16px;"></i> Valet Parking Gratuito</span>
+                </div>
+
+                <a href="#agendamento" class="btn-primary interactive-btn" onclick="navegarPara('agendamento'); return false;">
+                    Agendar Minha Visita <i data-lucide="arrow-right" style="width:17px; height:17px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCEDIMENTOS / SERVIÇOS -->
+    <section id="servicos" class="section reveal">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-tag">Catálogo de Excelência</span>
+                <h2 class="section-title">Nossos Procedimentos Exclusivos</h2>
+                <p class="section-desc">Conheça nossos serviços de alta performance desenvolvidos sob medida para o seu estilo.</p>
+            </div>
+
+            <div class="procedures-grid" id="proceduresGrid">
+                <article class="proc-card">
+                    <div class="proc-img-box">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=85" alt="Corte e Visagismo">
+                        <span class="proc-modality">Cabelos</span>
+                    </div>
+                    <div class="proc-body">
+                        <div>
+                            <h3>Corte & Visagismo Avançado</h3>
+                            <p>Análise detalhada do formato do rosto e estilo de vida para criar um corte personalizado que realça sua personalidade.</p>
+                        </div>
+                        <div>
+                            <div class="proc-meta">
+                                <span><i data-lucide="clock" style="width:14px; height:14px;"></i> 60 min</span>
+                                <span>A partir de R$ 180</span>
+                            </div>
+                            <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Corte & Visagismo Avançado')">
+                                <i data-lucide="calendar-plus" style="width:17px; height:17px;"></i>
+                                <span>Agendar Procedimento</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proc-card">
+                    <div class="proc-img-box">
+                        <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=85" alt="Coloração e Mechas">
+                        <span class="proc-modality">Coloração</span>
+                    </div>
+                    <div class="proc-body">
+                        <div>
+                            <h3>Mechas & Balayage Exclusivas</h3>
+                            <p>Técnicas modernas de clareamento com preservação da fibra capilar, brilho espelhado e transição de tom impecável.</p>
+                        </div>
+                        <div>
+                            <div class="proc-meta">
+                                <span><i data-lucide="clock" style="width:14px; height:14px;"></i> 180 min</span>
+                                <span>A partir de R$ 450</span>
+                            </div>
+                            <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Mechas & Balayage Exclusivas')">
+                                <i data-lucide="calendar-plus" style="width:17px; height:17px;"></i>
+                                <span>Agendar Procedimento</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proc-card">
+                    <div class="proc-img-box">
+                        <img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=700&q=85" alt="Tratamento Capilar Kérastase">
+                        <span class="proc-modality">Tratamento</span>
+                    </div>
+                    <div class="proc-body">
+                        <div>
+                            <h3>Cronograma Capilar Kérastase</h3>
+                            <p>Protocolo profundo de nutrição, reconstrução e hidratação com ativos nanotecnológicos para cabelos danificados.</p>
+                        </div>
+                        <div>
+                            <div class="proc-meta">
+                                <span><i data-lucide="clock" style="width:14px; height:14px;"></i> 90 min</span>
+                                <span>A partir de R$ 250</span>
+                            </div>
+                            <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Cronograma Capilar Kérastase')">
+                                <i data-lucide="calendar-plus" style="width:17px; height:17px;"></i>
+                                <span>Agendar Procedimento</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proc-card">
+                    <div class="proc-img-box">
+                        <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=85" alt="Manicure e Spa dos Pés">
+                        <span class="proc-modality">Unhas</span>
+                    </div>
+                    <div class="proc-body">
+                        <div>
+                            <h3>Nail Design & Spa dos Pés</h3>
+                            <p>Esmaltação em gel de alta durabilidade, blindagem, cutilagem russa e spa relaxante com esfoliação e hidratação profunda.</p>
+                        </div>
+                        <div>
+                            <div class="proc-meta">
+                                <span><i data-lucide="clock" style="width:14px; height:14px;"></i> 75 min</span>
+                                <span>A partir de R$ 120</span>
+                            </div>
+                            <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Nail Design & Spa dos Pés')">
+                                <i data-lucide="calendar-plus" style="width:17px; height:17px;"></i>
+                                <span>Agendar Procedimento</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proc-card">
+                    <div class="proc-img-box">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=85" alt="Limpeza de Pele Profunda">
+                        <span class="proc-modality">Estética</span>
+                    </div>
+                    <div class="proc-body">
+                        <div>
+                            <h3>Limpeza de Pele com Peeling</h3>
+                            <p>Higienização profunda, extração indolor, peeling ultrassônico e máscara calmante revitalizante para uma pele radiante.</p>
+                        </div>
+                        <div>
+                            <div class="proc-meta">
+                                <span><i data-lucide="clock" style="width:14px; height:14px;"></i> 90 min</span>
+                                <span>A partir de R$ 220</span>
+                            </div>
+                            <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Limpeza de Pele com Peeling')">
+                                <i data-lucide="calendar-plus" style="width:17px; height:17px;"></i>
+                                <span>Agendar Procedimento</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proc-card">
+                    <div class="proc-img-box">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=85" alt="Maquiagem e Penteado de Noiva">
+                        <span class="proc-modality">Noivas & Festas</span>
+                    </div>
+                    <div class="proc-body">
+                        <div>
+                            <h3>Dia de Noiva & Produção de Festa</h3>
+                            <p>Maquiagem HD à prova d'água, penteado estruturado de alta fixação, acompanhamento exclusivo e suíte privativa.</p>
+                        </div>
+                        <div>
+                            <div class="proc-meta">
+                                <span><i data-lucide="clock" style="width:14px; height:14px;"></i> 240 min</span>
+                                <span>Sob Consulta</span>
+                            </div>
+                            <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Dia de Noiva & Produção de Festa')">
+                                <i data-lucide="calendar-plus" style="width:17px; height:17px;"></i>
+                                <span>Agendar Procedimento</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOSSA EQUIPE & CURSOS -->
+    <section id="equipe" class="section about-section reveal">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-tag">Profissionais Renomados</span>
+                <h2 class="section-title">Conheça Nossa Equipe Especializada</h2>
+                <p class="section-desc">Especialistas certificados com ampla experiência em grandes centros de beleza internacionais.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Isadora Montemor">
+                    <div class="team-info">
+                        <h3>Isadora Montemor</h3>
+                        <span class="team-role">Diretora Artística & Visagista</span>
+                        <p class="team-courses"><strong>Formação & Cursos:</strong> Académie L'Oréal Paris (Paris), Vidal Sassoon Academy (Londres), Especialização em Visagismo Avançado Philip Hallawell.</p>
+                        <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Corte & Visagismo Avançado')">
+                            Agendar com Isadora
+                        </button>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Matheus Laurent">
+                    <div class="team-info">
+                        <h3>Matheus Laurent</h3>
+                        <span class="team-role">Master Colorist & Hair Stylist</span>
+                        <p class="team-courses"><strong>Formação & Cursos:</strong> Wella Master Color Expert (Frankfurt), Kérastase Ambassador Training, Técnicas de Balayage em Nova York.</p>
+                        <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Mechas & Balayage Exclusivas')">
+                            Agendar com Matheus
+                        </button>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Camila Duarte">
+                    <div class="team-info">
+                        <h3>Camila Duarte</h3>
+                        <span class="team-role">Esteticista & Cosmetóloga</span>
+                        <p class="team-courses"><strong>Formação & Cursos:</strong> Graduação em Estética e Cosmetologia (USP), Certificação Internacional em Peeling Avançado e Microagulhamento (Zurique).</p>
+                        <button class="btn-schedule-card interactive-btn" onclick="selecionarProcedimento('Limpeza de Pele com Peeling')">
+                            Agendar com Camila
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA / ESPAÇO -->
+    <section id="galeria" class="section clinic-section reveal">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-tag">Infraestrutura</span>
+                <h2 class="section-title">Nosso Espaço Exclusivo</h2>
+                <p class="section-desc">Ambientes climatizados, poltronas ergonômicas e total conforto para a sua experiência.</p>
+            </div>
+
+            <div class="carousel-wrapper">
+                <div class="carousel-track" id="clinicTrack">
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=85" alt="Salão Principal">
+                        <div class="slide-caption">
+                            <strong>Salão Principal — Estações de Cabelo</strong>
+                            <span>Design contemporâneo, iluminação planejada e total conforto.</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=85" alt="Sala de Lavatório e Spa">
+                        <div class="slide-caption">
+                            <strong>Sala de Lavatório & Spa Capilar</strong>
+                            <span>Poltronas com massagem shiatsu e cromoterapia relaxante.</span>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1512290900672-1725b87198a2?auto=format&fit=crop&w=1200&q=85" alt="Sala de Estética">
+                        <div class="slide-caption">
+                            <strong>Cabine de Estética Facial & Corporal</strong>
+                            <span>Ambiente reservado e esterilizado para procedimentos avançados.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-nav carousel-prev interactive-btn" onclick="moveClinicSlide(-1)" aria-label="Slide anterior">
+                    <i data-lucide="chevron-left"></i>
+                </button>
+                <button class="carousel-nav carousel-next interactive-btn" onclick="moveClinicSlide(1)" aria-label="Próximo slide">
+                    <i data-lucide="chevron-right"></i>
+                </button>
+
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AGENDAMENTO PELO WHATSAPP -->
+    <section id="agendamento" class="section reveal">
+        <div class="container">
+            <div class="booking-box">
+                <div class="booking-info">
+                    <span class="section-tag">Agendamento Rápido</span>
+                    <h2>Agende seu Horário pelo WhatsApp</h2>
+                    <p>Selecione o procedimento e o profissional de sua preferência. Retornamos em minutos para confirmar seu horário.</p>
+
+                    <div class="contact-detail">
+                        <i data-lucide="map-pin" style="width:19px; height:19px;"></i>
+                        <span><strong>Endereço:</strong> Alameda das Rosas, 420 — Jardim Paulista, São Paulo/SP</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i data-lucide="clock" style="width:19px; height:19px;"></i>
+                        <span><strong>Horário:</strong> Terça a Sábado, das 09h às 20h</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i data-lucide="phone" style="width:19px; height:19px;"></i>
+                        <span><strong>WhatsApp:</strong> (11) 98765-4321 • contato@belleepoque.com.br</span>
+                    </div>
+                </div>
+
+                <form onsubmit="enviarAgendamentoWhatsApp(event)">
+                    <div class="form-group">
+                        <label for="cliNome">Seu Nome Completo</label>
+                        <input type="text" id="cliNome" required placeholder="Digite seu nome completo">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cliServico">Procedimento</label>
+                            <select id="cliServico">
+                                <option value="Corte & Visagismo Avançado">Corte & Visagismo Avançado</option>
+                                <option value="Mechas & Balayage Exclusivas">Mechas & Balayage Exclusivas</option>
+                                <option value="Cronograma Capilar Kérastase">Cronograma Capilar Kérastase</option>
+                                <option value="Nail Design & Spa dos Pés">Nail Design & Spa dos Pés</option>
+                                <option value="Limpeza de Pele com Peeling">Limpeza de Pele com Peeling</option>
+                                <option value="Dia de Noiva & Produção de Festa">Dia de Noiva & Produção de Festa</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cliProfissional">Profissional Preferido</label>
+                            <select id="cliProfissional">
+                                <option value="Qualquer Profissional Disponível">Qualquer Profissional</option>
+                                <option value="Isadora Montemor">Isadora Montemor</option>
+                                <option value="Matheus Laurent">Matheus Laurent</option>
+                                <option value="Camila Duarte">Camila Duarte</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cliDataTurno">Melhor Dia e Horário</label>
+                        <input type="text" id="cliDataTurno" required placeholder="Ex: Quinta-feira às 14h">
+                    </div>
+
+                    <button type="submit" class="btn-primary interactive-btn" style="width:100%; justify-content:center; background:#25D366; box-shadow: 0 12px 28px rgba(37, 211, 102, 0.34);">
+                        <i data-lucide="message-circle" style="width:19px; height:19px;"></i>
+                        Enviar Agendamento no WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Ateliê Belle Époque</h4>
+                    <p style="font-size:0.9rem; color:#D4C5B9; margin-bottom:14px;">Salão de beleza e spa de altíssimo padrão dedicado a realçar sua essência com sofisticação e técnica impecável.</p>
+                    <p style="font-size:0.82rem; color:#A8988C;">CNPJ: 45.192.810/0001-99<br>Responsável Técnica: Isadora Montemor</p>
+                </div>
+
+                <div>
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#inicio" onclick="navegarPara('inicio'); return false;"><i data-lucide="chevron-right" style="width:14px; height:14px;"></i> Início</a></li>
+                        <li><a href="#sobre" onclick="navegarPara('sobre'); return false;"><i data-lucide="chevron-right" style="width:14px; height:14px;"></i> Sobre o Salão</a></li>
+                        <li><a href="#servicos" onclick="navegarPara('servicos'); return false;"><i data-lucide="chevron-right" style="width:14px; height:14px;"></i> Procedimentos</a></li>
+                        <li><a href="#equipe" onclick="navegarPara('equipe'); return false;"><i data-lucide="chevron-right" style="width:14px; height:14px;"></i> Nossa Equipe</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Atendimento</h4>
+                    <ul>
+                        <li><a href="#galeria" onclick="navegarPara('galeria'); return false;"><i data-lucide="chevron-right" style="width:14px; height:14px;"></i> Consultório / Espaço</a></li>
+                        <li><a href="#agendamento" onclick="navegarPara('agendamento'); return false;"><i data-lucide="chevron-right" style="width:14px; height:14px;"></i> Agendar Horário</a></li>
+                        <li><a href="https://wa.me/5511987654321" target="_blank" rel="noopener"><i data-lucide="chevron-right" style="width:14px; height:14px;"></i> WhatsApp Direto</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Localização</h4>
+                    <p style="font-size:0.88rem; color:#D4C5B9; margin-bottom:8px;">Alameda das Rosas, 420 — Jardim Paulista<br>São Paulo — SP, CEP 01420-001</p>
+                    <p style="font-size:0.88rem; color:#D4C5B9; margin-bottom:8px;">Tel / WhatsApp: (11) 98765-4321</p>
+                    <p style="font-size:0.88rem; color:#D4C5B9;">E-mail: contato@belleepoque.com.br</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Ateliê Belle Époque Salão de Beleza Ltda. — Todos os direitos reservados.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
